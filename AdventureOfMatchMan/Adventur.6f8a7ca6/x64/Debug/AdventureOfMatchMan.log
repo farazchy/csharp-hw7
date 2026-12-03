@@ -1,0 +1,13 @@
+﻿  AdventureOfMatchMan.cpp
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(87,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(88,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(89,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(90,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(91,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(92,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(93,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(94,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(97,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(98,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\AdventureOfMatchMan\AdventureOfMatchMan.cpp(197,42): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  AdventureOfMatchMan.vcxproj -> C:\Users\Faraz\source\repos\AdventureOfMatchMan\x64\Debug\AdventureOfMatchMan.exe
